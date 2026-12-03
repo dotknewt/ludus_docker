@@ -13,7 +13,6 @@ Install Docker on a Ludus Debian VM.
 roles:
   - name: dotknewt.ludus_docker
     src: https://github.com/dotknewt/ludus_docker
-    version: 2.0.0
 ```
 
 ## Range Config
