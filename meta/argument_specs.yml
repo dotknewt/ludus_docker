@@ -3,7 +3,7 @@ argument_specs:
   main:
     short_description: Install Docker on a Ludus Debian VM.
     options:
-      ludus_install_docker_user:
+      ludus_docker_user:
         type: str
         required: false
         default: debian

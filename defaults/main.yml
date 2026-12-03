@@ -1,2 +1,2 @@
 ---
-ludus_install_docker_user: debian
+ludus_docker_user: debian

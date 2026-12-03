@@ -1,6 +1,6 @@
 ---
 galaxy_info:
-  role_name: linux_install_docker
+  role_name: ludus_docker
   author: dotknewt
   description: Install Docker on a Ludus Debian VM.
   license: AGPL-3.0-or-later

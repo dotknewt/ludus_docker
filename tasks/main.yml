@@ -49,7 +49,7 @@
 
 - name: Add the selected user to the Docker group
   ansible.builtin.user:
-    name: "{{ ludus_install_docker_user }}"
+    name: "{{ ludus_docker_user }}"
     groups:
       - docker
     append: true
