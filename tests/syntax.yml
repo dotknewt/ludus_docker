@@ -8,6 +8,7 @@
       ansible.builtin.fail:
         msg: This playbook is for --syntax-check only; do not run it normally.
   roles:
-    - role: dotknewt.ludus_docker
+    # Parse this checkout even when dotknewt.ludus_docker is installed elsewhere.
+    - role: '{{ playbook_dir | dirname }}'
   vars:
     ludus_docker_user: debian
