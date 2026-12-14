@@ -9,6 +9,19 @@ Install Docker on a Ludus Debian VM.
 
 ## Install
 
+Ansible Galaxy:
+
+```console
+ansible-galaxy role install dotknewt.ludus_docker
+```
+
+```yaml
+roles:
+  - name: dotknewt.ludus_docker
+```
+
+Git repository:
+
 ```yaml
 roles:
   - name: dotknewt.ludus_docker
